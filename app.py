@@ -1,12 +1,22 @@
-from flask import Flask,render_template
+import os
 
-app = Flask(__name__)
+from flask import Flask, send_from_directory
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+app = Flask(__name__, static_folder="static")
 
 
-@app.route("/")
-def hello_world():
-    return render_template('home.html')
+@app.get("/")
+def storefront():
+    """Serve the single-file storefront."""
+    return send_from_directory(BASE_DIR, "index.html")
+
+
+@app.get("/health")
+def health():
+    return {"status": "ok"}
 
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", debug=True)
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", "5000")), debug=False)
