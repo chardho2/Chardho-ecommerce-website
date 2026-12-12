@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chardho Silks — Premium Handwoven Silk Sarees</title>
-<meta name="description" content="Chardho Silks — where tradition meets trend. Discover handwoven Kanjivaram, Banarasi, Paithani, Dharmavaram and Patola silk sarees, crafted by master weavers and delivered across India.">
+<meta name="description" content="Chardho Silks — where tradition meets trend. Kanjivaram, Banarasi, Paithani, Dharmavaram, Patola and everyday semi-Kanchipattu silk sarees, delivered across India.">
 <meta name="theme-color" content="#FAF8F3">
 <meta property="og:title" content="Chardho Silks — Tradition Woven in Every Thread">
 <meta property="og:description" content="Premium handwoven silk sarees from India's finest weaving clusters.">
@@ -1942,6 +1942,7 @@ input[type="search"]::-ms-clear{display:none;width:0;height:0}
               <a href="#/shop?cat=Chanderi" role="menuitem">Chanderi <span>01</span></a>
               <a href="#/shop?cat=Maheshwari" role="menuitem">Maheshwari <span>01</span></a>
               <a href="#/shop?cat=Muga" role="menuitem">Muga <span>01</span></a>
+              <a href="#/shop?cat=Semi%20Kanchipattu" role="menuitem">Semi Kanchipattu <span>20</span></a>
             </div>
             <div class="mega-col">
               <p class="mega-title">By Occasion</p>
@@ -1950,7 +1951,7 @@ input[type="search"]::-ms-clear{display:none;width:0;height:0}
               <a href="#/shop?occ=Festive" role="menuitem">Festive Soirées</a>
               <a href="#/shop?occ=Everyday" role="menuitem">Everyday Silks</a>
               <a href="#/shop?occ=Gifting" role="menuitem">Gifting</a>
-              <a href="#/shop" role="menuitem">View all sarees <span>19</span></a>
+              <a href="#/shop" role="menuitem">View all sarees <span>39</span></a>
             </div>
             <div class="mega-col">
               <p class="mega-title">By Edit</p>
@@ -2011,6 +2012,7 @@ input[type="search"]::-ms-clear{display:none;width:0;height:0}
       <a href="#/shop?cat=Dharmavaram">Dharmavaram</a>
       <a href="#/shop?cat=Patola">Patola</a>
       <a href="#/shop?cat=Muga">Muga Silk</a>
+      <a href="#/shop?cat=Semi%20Kanchipattu">Semi Kanchipattu</a>
       <a href="#/collections/bridal">The Bridal Edit</a>
       <a href="#/shop?tag=new">New Arrivals</a>
       <a href="#/shop?tag=best">Best Sellers</a>
@@ -2081,6 +2083,7 @@ input[type="search"]::-ms-clear{display:none;width:0;height:0}
         <a href="#/shop?cat=Mysore%20Silk">Mysore Silk</a>
         <a href="#/shop?cat=Pochampally">Pochampally</a>
         <a href="#/shop?cat=Uppada">Uppada</a>
+        <a href="#/shop?cat=Semi%20Kanchipattu">Semi Kanchipattu</a>
       </div>
     </div>
     <a class="menu-link" href="#/collections">Collections <svg class="icon"><use href="#i-chevron-right"/></svg></a>
@@ -2415,6 +2418,47 @@ const PRODUCTS = [
     details:['Pure mulberry silk, handwoven in Kanchipuram','Korvai contrast pallu in navy with floral bunch','Fine gold checks and leaf buti across the body','Green selvedge with broad zari border','5.5 m saree with 0.8 m unstitched blouse piece']
   }
 ];
+const SEMI_SEEDS = [
+  ['p20','Aparna','Magenta','#B3246E',2499,'silver floral buta','a silver zari border','Half-fine silver zari',4.7,64],
+  ['p21','Charita','Red','#B0312F',2599,'gold floral buta','a silver zari border','Half-fine silver zari',4.6,58],
+  ['p22','Madhavi','Maroon','#6E2230',2399,'gold floral buta','a silver zari border','Half-fine silver zari',4.7,71],
+  ['p23','Hema','Mustard','#C89527',2299,'gold checks with paisley buta','a broad paisley border','Half-fine gold zari',4.5,83],
+  ['p24','Suvarna','Mustard','#C89527',2699,'gold checks and buti','a contrast green pallu','Half-fine gold zari',4.7,49],
+  ['p25','Shalini','Red','#B0312F',2799,'gold floral buta','a contrast green pallu','Half-fine gold zari',4.8,42],
+  ['p26','Valli','Teal','#1E6B62',2549,'gold checks and round buta','a copper-gold border','Half-fine gold zari',4.6,66],
+  ['p27','Bhavya','Rust','#A9502F',2649,'gold paisley buta','a contrast purple pallu','Half-fine gold zari',4.7,55],
+  ['p28','Nirmala','Magenta','#B3246E',2449,'silver floral buta','a silver zari border','Half-fine silver zari',4.8,74],
+  ['p29','Yamini','Violet','#5B2D71',2749,'gold floral buta','a contrast green pallu','Half-fine gold zari',4.7,39],
+  ['p30','Rukmini','Rust','#A9502F',2349,'gold paisley buta','a contrast purple pallu','Half-fine gold zari',4.6,61],
+  ['p31','Kiran','Emerald','#1F6B45',2599,'gold checks and tree buta','a contrast pink border','Half-fine gold zari',4.7,52],
+  ['p32','Meghana','Black','#1C1B19',2849,'silver checks and leaf buta','a contrast pink border','Half-fine silver zari',4.8,35],
+  ['p33','Aishwarya','Mustard','#C89527',2699,'gold floral buta','a contrast pink pallu','Half-fine gold zari',4.7,47],
+  ['p34','Padmini','Emerald','#1F6B45',2499,'gold checks and round buta','a contrast pink border','Half-fine gold zari',4.6,69],
+  ['p35','Lavanya','Lilac','#A57EA0',2199,'silver floral buta','a silver zari border','Half-fine silver zari',4.5,88],
+  ['p36','Sushma','Violet','#5B2D71',2899,'gold checks and floral buta','a contrast blue pallu','Half-fine gold zari',4.8,31],
+  ['p37','Vaishnavi','Rust','#A9502F',2399,'gold floral buta','a contrast purple pallu','Half-fine gold zari',4.6,57],
+  ['p38','Roshni','Rose','#C9788A',2599,'silver floral buta','a silver zari border','Half-fine silver zari',4.7,46],
+  ['p39','Shanti','Grey','#8E8C88',2299,'silver floral buta','a silver zari border','Half-fine silver zari',4.5,79]
+];
+function semiCap(s){ return s.charAt(0).toUpperCase() + s.slice(1); }
+SEMI_SEEDS.forEach(function(r){
+  const slug = r[1].toLowerCase();
+  PRODUCTS.push({
+    id:r[0], name:r[1], cat:'Semi Kanchipattu', weave:'Semi Kanchipattu',
+    colour:r[2], colourHex:r[3],
+    price:r[4], mrp:2999,
+    tag:null, isNew:false, isBest:false,
+    occasion:['Everyday','Festive','Gifting'],
+    stock:'In stock', stockLevel:12,
+    rating:r[8], reviews:r[9],
+    image:IMG+r[0]+'-'+slug+'.jpg', detailImage:IMG+r[0]+'-'+slug+'-detail.jpg',
+    origin:'Kanchipuram, Tamil Nadu',
+    zari:r[7],
+    desc:'A semi-Kanchipattu in ' + r[2].toLowerCase() + ' with ' + r[5] + ', finished with ' + r[6] + '. The Kanchipuram silhouette — broad zari and a generous drape — at a price made for everyday wear.',
+    details:['Semi-Kanchipattu silk with half-fine zari', semiCap(r[5]) + ' across the body', semiCap(r[6]) + ' with traditional motifs', '5.5 m saree with 0.8 m blouse piece', 'Light enough for everyday, rich enough for a festival']
+  });
+});
+
 
 PRODUCTS.forEach(p => {
   p.discount = Math.round((1 - p.price / p.mrp) * 100);
@@ -2455,6 +2499,7 @@ const SORT_OPTIONS = [
 ];
 
 const PRICE_BANDS = [
+  { value:'under-3', label:'Under ₹3,000', min:0, max:2999 },
   { value:'under-10', label:'Under ₹10,000', min:0, max:9999 },
   { value:'10-20', label:'₹10,000 – ₹20,000', min:10000, max:20000 },
   { value:'20-30', label:'₹20,000 – ₹30,000', min:20000, max:30000 },
@@ -3186,8 +3231,8 @@ function shopIntro(params){
   if(tag === 'best') return 'The pieces our patrons return to — tested by weddings, festivals and everyday wear.';
   if(params.get('q')) return 'Sarees matching “' + esc(params.get('q')) + '”.';
   const cats = params.getAll('cat');
-  if(cats.length === 1) return 'Handwoven ' + cats[0] + ' silk, chosen for its fall, finish and zari.';
-  return 'Every Chardho saree is handwoven and individually chosen. Filter by weave, colour or occasion to find yours.';
+  if(cats.length === 1) return (cats[0] === 'Semi Kanchipattu' ? 'Semi-Kanchipattu silk with half-fine zari, chosen for its fall, finish and value.' : 'Handwoven ' + cats[0] + ' silk, chosen for its fall, finish and zari.');
+  return 'Every Chardho saree is individually chosen. Filter by weave, colour or occasion to find yours.';
 }
 function sortProducts(list, sort){
   const arr = list.slice();
