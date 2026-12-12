@@ -1935,7 +1935,7 @@ input[type="search"]::-ms-clear{display:none;width:0;height:0}
             <div class="mega-col">
               <p class="mega-title">By Weave</p>
               <a href="#/shop?cat=Kanjivaram" role="menuitem">Kanjivaram <span>03</span></a>
-              <a href="#/shop?cat=Banarasi" role="menuitem">Banarasi <span>01</span></a>
+              <a href="#/shop?cat=Banarasi" role="menuitem">Banarasi <span>02</span></a>
               <a href="#/shop?cat=Paithani" role="menuitem">Paithani <span>01</span></a>
               <a href="#/shop?cat=Dharmavaram" role="menuitem">Dharmavaram <span>01</span></a>
               <a href="#/shop?cat=Patola" role="menuitem">Patola <span>01</span></a>
@@ -1950,7 +1950,7 @@ input[type="search"]::-ms-clear{display:none;width:0;height:0}
               <a href="#/shop?occ=Festive" role="menuitem">Festive Soirées</a>
               <a href="#/shop?occ=Everyday" role="menuitem">Everyday Silks</a>
               <a href="#/shop?occ=Gifting" role="menuitem">Gifting</a>
-              <a href="#/shop" role="menuitem">View all sarees <span>16</span></a>
+              <a href="#/shop" role="menuitem">View all sarees <span>17</span></a>
             </div>
             <div class="mega-col">
               <p class="mega-title">By Edit</p>
@@ -2371,6 +2371,20 @@ const PRODUCTS = [
     zari:'Rose-gold floral satin brocade',
     desc:'A midnight-blue Tanchoi, its surface covered with rose-gold floral brocade in the satin weave that gives the saree its liquid fall. No zari, no glitter — just silk catching the light as it moves.',
     details:['Pure silk, handwoven in Varanasi','Tanchoi satin weave with floral brocade','Tonal rose-gold selvedge and pallu','5.5 m saree with 0.8 m blouse piece','Silk Mark certified']
+  },
+  {
+    id:'p17', name:'Zohra', cat:'Banarasi', weave:'Banarasi Silk',
+    colour:'Plum', colourHex:'#402238',
+    price:19500, mrp:24900,
+    tag:'New Arrival', isNew:true, isBest:false,
+    occasion:['Wedding','Festive','Gifting'],
+    stock:'Only 4 left', stockLevel:4,
+    rating:4.9, reviews:38,
+    image:IMG+'p17-zohra-banarasi.jpg', detailImage:IMG+'p17-zohra-banarasi-detail.jpg',
+    origin:'Varanasi, Uttar Pradesh',
+    zari:'Fine gold pinstripes, kadhwa buti',
+    desc:'A plum Banarasi shot with fine gold pinstripes, broken by kadhwa floral butis and closed with a broad gold zari border. The pallu falls to soft taupe, framed in zari — an old Banaras idiom, cut for a modern wardrobe.',
+    details:['Pure katan silk, handwoven in Varanasi','Fine gold pinstripes with kadhwa floral buti','Broad ornate gold zari border with taupe pallu','5.5 m saree with 0.8 m unstitched blouse piece','Silk Mark certified']
   }
 ];
 
@@ -2384,7 +2398,7 @@ const COLLECTIONS = [
   {
     slug:'bridal', title:'The Bridal Edit', kicker:'For the days that matter most',
     desc:'Crimson Kanjivaram, Paithani peacocks and Dharmavaram gold — sarees chosen for weddings, muhurthams and the women who carry them.',
-    image:IMG+'p9-bridal-aadhya.jpg', cardImage:IMG+'p9-bridal-aadhya-detail.jpg', ids:['p9','p10','p1','p12','p11','p3']
+    image:IMG+'p9-bridal-aadhya.jpg', cardImage:IMG+'p9-bridal-aadhya-detail.jpg', ids:['p9','p10','p1','p12','p11','p3','p17']
   },
   {
     slug:'festive', title:'Festive Soirées', kicker:'Light, lustre and celebration',
@@ -2398,8 +2412,8 @@ const COLLECTIONS = [
   },
   {
     slug:'heritage', title:'Heritage Weaves', kicker:'GI-tagged, handloom, irreplaceable',
-    desc:'Kanjivaram, Patola, Muga and Pochampally — traditions protected by geography and carried by families of weavers.',
-    image:IMG+'p3-patola-rani.jpg', cardImage:IMG+'p3-patola-rani-detail.jpg', ids:['p1','p3','p5','p7','p11','p15','p16']
+    desc:'Kanjivaram, Banarasi, Patola, Muga and Pochampally — traditions protected by geography and carried by families of weavers.',
+    image:IMG+'p3-patola-rani.jpg', cardImage:IMG+'p3-patola-rani-detail.jpg', ids:['p1','p3','p5','p7','p11','p15','p16','p17']
   }
 ];
 

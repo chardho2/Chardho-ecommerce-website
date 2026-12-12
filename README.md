@@ -3,7 +3,7 @@
 **Where Tradition Meets Trend** — a luxury storefront for handwoven Indian silk sarees.
 
 The entire experience lives in a single, self-contained [`index.html`](index.html): a hash-routed
-storefront with sixteen sarees across fourteen handloom weaves, four curated collections, wishlist,
+storefront with seventeen sarees across fourteen handloom weaves, four curated collections, wishlist,
 cart, demo checkout and account area. The catalogue spans Kanjivaram, Banarasi, Paithani,
 Dharmavaram, Gadwal, Patola, Chanderi, Maheshwari, Muga, Tanchoi, Tussar, Mysore silk, Pochampally
 and Uppada. Open the file directly in Chrome or Edge, or serve it with the small Flask wrapper.
