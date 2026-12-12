@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chardho Silks — Premium Handwoven Silk Sarees</title>
-<meta name="description" content="Chardho Silks — where tradition meets trend. Discover handwoven Kanjivaram, Banarasi, Patola and Chanderi silk sarees, crafted by master weavers and delivered across India.">
+<meta name="description" content="Chardho Silks — where tradition meets trend. Discover handwoven Kanjivaram, Banarasi, Paithani, Dharmavaram and Patola silk sarees, crafted by master weavers and delivered across India.">
 <meta name="theme-color" content="#FAF8F3">
 <meta property="og:title" content="Chardho Silks — Tradition Woven in Every Thread">
 <meta property="og:description" content="Premium handwoven silk sarees from India's finest weaving clusters.">
@@ -1412,10 +1412,10 @@ h1,h2,h3,h4,h5{margin:0;font-family:var(--serif);font-weight:400;line-height:1.1
   .hero-card strong{font-size:18px}
   .shop-layout{grid-template-columns:1fr}
   .filters{
-    position:fixed;top:0;left:0;bottom:0;z-index:94;width:min(360px,90vw);
+    position:fixed;top:0;left:0;bottom:0;height:100vh;height:100dvh;z-index:94;width:min(360px,90vw);
     background:var(--ivory);padding:18px 20px 26px;max-height:none;
     transform:translateX(-102%);transition:transform .45s var(--ease-out);
-    overflow-y:auto;box-shadow:var(--shadow-lg);
+    overflow-y:auto;overscroll-behavior:contain;box-shadow:var(--shadow-lg);
   }
   .filters.is-open{transform:none}
   .filters-close{display:grid;place-items:center;width:34px;height:34px;border-radius:50%}
@@ -1936,10 +1936,12 @@ input[type="search"]::-ms-clear{display:none;width:0;height:0}
               <p class="mega-title">By Weave</p>
               <a href="#/shop?cat=Kanjivaram" role="menuitem">Kanjivaram <span>03</span></a>
               <a href="#/shop?cat=Banarasi" role="menuitem">Banarasi <span>01</span></a>
+              <a href="#/shop?cat=Paithani" role="menuitem">Paithani <span>01</span></a>
+              <a href="#/shop?cat=Dharmavaram" role="menuitem">Dharmavaram <span>01</span></a>
               <a href="#/shop?cat=Patola" role="menuitem">Patola <span>01</span></a>
               <a href="#/shop?cat=Chanderi" role="menuitem">Chanderi <span>01</span></a>
-              <a href="#/shop?cat=Tussar" role="menuitem">Tussar <span>01</span></a>
-              <a href="#/shop?cat=Mysore%20Silk" role="menuitem">Mysore Silk <span>01</span></a>
+              <a href="#/shop?cat=Maheshwari" role="menuitem">Maheshwari <span>01</span></a>
+              <a href="#/shop?cat=Muga" role="menuitem">Muga <span>01</span></a>
             </div>
             <div class="mega-col">
               <p class="mega-title">By Occasion</p>
@@ -1948,7 +1950,7 @@ input[type="search"]::-ms-clear{display:none;width:0;height:0}
               <a href="#/shop?occ=Festive" role="menuitem">Festive Soirées</a>
               <a href="#/shop?occ=Everyday" role="menuitem">Everyday Silks</a>
               <a href="#/shop?occ=Gifting" role="menuitem">Gifting</a>
-              <a href="#/shop?cat=Pochampally" role="menuitem">Pochampally</a>
+              <a href="#/shop" role="menuitem">View all sarees <span>16</span></a>
             </div>
             <div class="mega-col">
               <p class="mega-title">By Edit</p>
@@ -2005,7 +2007,10 @@ input[type="search"]::-ms-clear{display:none;width:0;height:0}
       <a href="#/shop">All Sarees</a>
       <a href="#/shop?cat=Kanjivaram">Kanjivaram</a>
       <a href="#/shop?cat=Banarasi">Banarasi</a>
+      <a href="#/shop?cat=Paithani">Paithani</a>
+      <a href="#/shop?cat=Dharmavaram">Dharmavaram</a>
       <a href="#/shop?cat=Patola">Patola</a>
+      <a href="#/shop?cat=Muga">Muga Silk</a>
       <a href="#/collections/bridal">The Bridal Edit</a>
       <a href="#/shop?tag=new">New Arrivals</a>
       <a href="#/shop?tag=best">Best Sellers</a>
@@ -2064,8 +2069,14 @@ input[type="search"]::-ms-clear{display:none;width:0;height:0}
       <div class="menu-sub" id="menuWeaves">
         <a href="#/shop?cat=Kanjivaram">Kanjivaram</a>
         <a href="#/shop?cat=Banarasi">Banarasi</a>
+        <a href="#/shop?cat=Paithani">Paithani</a>
+        <a href="#/shop?cat=Dharmavaram">Dharmavaram</a>
+        <a href="#/shop?cat=Gadwal">Gadwal</a>
         <a href="#/shop?cat=Patola">Patola</a>
         <a href="#/shop?cat=Chanderi">Chanderi</a>
+        <a href="#/shop?cat=Maheshwari">Maheshwari</a>
+        <a href="#/shop?cat=Muga">Muga</a>
+        <a href="#/shop?cat=Tanchoi">Tanchoi</a>
         <a href="#/shop?cat=Tussar">Tussar</a>
         <a href="#/shop?cat=Mysore%20Silk">Mysore Silk</a>
         <a href="#/shop?cat=Pochampally">Pochampally</a>
@@ -2276,6 +2287,90 @@ const PRODUCTS = [
     zari:'Broad pure zari border, korvai pallu',
     desc:'The Chardho signature. A deep burgundy Kanjivaram with a broad pure-zari border and a korvai pallu of intricate paisley — photographed here exactly as it arrives: unstitched, unhurried, unmistakable.',
     details:['Pure mulberry silk, handwoven in Kanchipuram','Broad pure zari border with paisley pallu','Korvai three-shuttle weaving technique','5.5 m saree with 0.8 m unstitched blouse piece','Silk Mark certified, GI-tagged weave']
+  },
+  {
+    id:'p11', name:'Morpankhi', cat:'Paithani', weave:'Paithani Silk',
+    colour:'Emerald', colourHex:'#14614D',
+    price:26500, mrp:33000,
+    tag:'New Arrival', isNew:true, isBest:false,
+    occasion:['Bridal','Wedding','Festive'],
+    stock:'Only 3 left', stockLevel:3,
+    rating:4.9, reviews:27,
+    image:IMG+'p11-paithani-morpankhi.jpg', detailImage:IMG+'p11-paithani-morpankhi-detail.jpg',
+    origin:'Yeola, Maharashtra',
+    zari:'Pure gold zari, peacock pallu',
+    desc:'An emerald Paithani from Yeola, its pallu opening into a peacock worked in pure gold zari. The tapestry weave is built motif by motif, so the birds shift colour as the silk moves — a Maharashtrian heirloom with a modern fall.',
+    details:['Pure mulberry silk, handwoven in Yeola','Tapestry-woven gold zari peacock pallu','Broad gold border with traditional motifs','5.5 m saree with 0.8 m unstitched blouse piece','GI-tagged Paithani weave']
+  },
+  {
+    id:'p12', name:'Deepthi', cat:'Dharmavaram', weave:'Dharmavaram Silk',
+    colour:'Magenta', colourHex:'#A32C5C',
+    price:21500, mrp:27000,
+    tag:'Bestseller', isNew:false, isBest:true,
+    occasion:['Bridal','Wedding'],
+    stock:'In stock', stockLevel:5,
+    rating:4.8, reviews:52,
+    image:IMG+'p12-dharmavaram-deepthi.jpg', detailImage:IMG+'p12-dharmavaram-deepthi-detail.jpg',
+    origin:'Dharmavaram, Andhra Pradesh',
+    zari:'Broad pure-gold zari border',
+    desc:'A Dharmavaram in deep magenta, its wide gold border carrying rudraksha and temple motifs across the pallu. Woven in the Rayalaseema tradition, it has the weight and presence of a bridal saree with a soft, obedient drape.',
+    details:['Pure silk, handwoven in Dharmavaram','Broad pure-gold zari border and pallu','Rudraksha, temple and mango motifs','5.5 m saree with 0.8 m unstitched blouse piece','Silk Mark certified']
+  },
+  {
+    id:'p13', name:'Gauri', cat:'Gadwal', weave:'Gadwal Silk Cotton',
+    colour:'Turmeric', colourHex:'#C6922C',
+    price:12900, mrp:16500,
+    tag:null, isNew:false, isBest:false,
+    occasion:['Everyday','Festive','Gifting'],
+    stock:'In stock', stockLevel:8,
+    rating:4.7, reviews:36,
+    image:IMG+'p13-gadwal-gauri.jpg', detailImage:IMG+'p13-gadwal-gauri-detail.jpg',
+    origin:'Gadwal, Telangana',
+    zari:'Contrast ivory and gold border',
+    desc:'A turmeric-yellow Gadwal with a contrast ivory border, the body woven in light silk-cotton and the border in pure silk, joined by the kuttu technique. Crisp, luminous and easy to carry from a morning puja to an evening gathering.',
+    details:['Silk-cotton body with a pure-silk border','Kuttu-joined contrast border and pallu','Traditional Gadwal motif layout','5.5 m saree with 0.8 m blouse piece','GI-tagged Telangana weave']
+  },
+  {
+    id:'p14', name:'Nandini', cat:'Maheshwari', weave:'Maheshwari Silk',
+    colour:'Teal', colourHex:'#1F5A63',
+    price:9800, mrp:12500,
+    tag:null, isNew:false, isBest:false,
+    occasion:['Everyday','Festive'],
+    stock:'In stock', stockLevel:10,
+    rating:4.7, reviews:64,
+    image:IMG+'p14-maheshwari-nandini.jpg', detailImage:IMG+'p14-maheshwari-nandini-detail.jpg',
+    origin:'Maheshwar, Madhya Pradesh',
+    zari:'Fine gold zari border and buti',
+    desc:'A teal Maheshwari from the Narmada ghats, scattered with fine gold buti and finished with a slim zari border that reads on both faces. Light enough for a long day, formal enough for a celebration.',
+    details:['Pure silk, handwoven in Maheshwar','Reversible gold zari border','Fine gold buti across the body','5.5 m saree with 0.8 m blouse piece','GI-tagged Maheshwari weave']
+  },
+  {
+    id:'p15', name:'Anuradha', cat:'Muga', weave:'Muga Silk',
+    colour:'Antique Gold', colourHex:'#C9A44C',
+    price:18900, mrp:23500,
+    tag:'Bestseller', isNew:false, isBest:true,
+    occasion:['Festive','Wedding','Gifting'],
+    stock:'Only 2 left', stockLevel:2,
+    rating:5.0, reviews:31,
+    image:IMG+'p15-muga-anuradha.jpg', detailImage:IMG+'p15-muga-anuradha-detail.jpg',
+    origin:'Sualkuchi, Assam',
+    zari:'Deep red woven border',
+    desc:'Assam\'s golden Muga silk, left close to its natural shade and edged with a deep red border. The fibre is never dyed to imitate gold — it simply is — and its lustre deepens with every wear and every wash.',
+    details:['100% natural Muga silk, handwoven in Sualkuchi','Undyed golden fibre with a red woven border','Traditional Assamese motif border','5.5 m saree with 0.8 m blouse piece','GI-tagged Muga silk']
+  },
+  {
+    id:'p16', name:'Raatrani', cat:'Tanchoi', weave:'Tanchoi Silk',
+    colour:'Midnight Blue', colourHex:'#1B2A44',
+    price:15600, mrp:19800,
+    tag:'New Arrival', isNew:true, isBest:false,
+    occasion:['Festive','Wedding'],
+    stock:'In stock', stockLevel:6,
+    rating:4.8, reviews:44,
+    image:IMG+'p16-tanchoi-raatrani.jpg', detailImage:IMG+'p16-tanchoi-raatrani-detail.jpg',
+    origin:'Varanasi, Uttar Pradesh',
+    zari:'Rose-gold floral satin brocade',
+    desc:'A midnight-blue Tanchoi, its surface covered with rose-gold floral brocade in the satin weave that gives the saree its liquid fall. No zari, no glitter — just silk catching the light as it moves.',
+    details:['Pure silk, handwoven in Varanasi','Tanchoi satin weave with floral brocade','Tonal rose-gold selvedge and pallu','5.5 m saree with 0.8 m blouse piece','Silk Mark certified']
   }
 ];
 
@@ -2288,23 +2383,23 @@ PRODUCTS.forEach(p => {
 const COLLECTIONS = [
   {
     slug:'bridal', title:'The Bridal Edit', kicker:'For the days that matter most',
-    desc:'Crimson Kanjivaram, ceremonial Patola and heirloom zari — sarees chosen for weddings, muhurthams and the women who carry them.',
-    image:IMG+'p9-bridal-aadhya.jpg', cardImage:IMG+'p9-bridal-aadhya-detail.jpg', ids:['p9','p1','p2','p10']
+    desc:'Crimson Kanjivaram, Paithani peacocks and Dharmavaram gold — sarees chosen for weddings, muhurthams and the women who carry them.',
+    image:IMG+'p9-bridal-aadhya.jpg', cardImage:IMG+'p9-bridal-aadhya-detail.jpg', ids:['p9','p10','p1','p12','p11','p3']
   },
   {
     slug:'festive', title:'Festive Soirées', kicker:'Light, lustre and celebration',
-    desc:'Rose Mysore silk, ivory Uppada and antique-gold Banarasi — pieces that move easily from puja at dawn to dinner after dark.',
-    image:IMG+'p6-mysore-gulabi.jpg', cardImage:IMG+'p6-mysore-gulabi-detail.jpg', ids:['p2','p6','p8','p10']
+    desc:'Rose Mysore, ivory Uppada, teal Maheshwari and midnight Tanchoi — pieces that move from puja at dawn to dinner after dark.',
+    image:IMG+'p6-mysore-gulabi.jpg', cardImage:IMG+'p6-mysore-gulabi-detail.jpg', ids:['p2','p6','p8','p10','p14','p15','p16','p13']
   },
   {
     slug:'everyday', title:'Everyday Silks', kicker:'For the ordinary, made extraordinary',
-    desc:'Airy Chanderi, raw tussar and crisp ikat — silk you can wear on a Tuesday, and still keep for thirty years.',
-    image:IMG+'p4-chanderi-saanjh.jpg', cardImage:IMG+'p4-chanderi-saanjh-detail.jpg', ids:['p4','p5','p7','p8']
+    desc:'Airy Chanderi, raw tussar, Gadwal silk-cotton and crisp ikat — silk for a Tuesday, kept for thirty years.',
+    image:IMG+'p4-chanderi-saanjh.jpg', cardImage:IMG+'p4-chanderi-saanjh-detail.jpg', ids:['p4','p5','p7','p8','p13','p14']
   },
   {
     slug:'heritage', title:'Heritage Weaves', kicker:'GI-tagged, handloom, irreplaceable',
-    desc:'Kanjivaram, Patola and Pochampally — traditions protected by geography and carried by families of weavers.',
-    image:IMG+'p3-patola-rani.jpg', cardImage:IMG+'p3-patola-rani-detail.jpg', ids:['p1','p3','p5','p7']
+    desc:'Kanjivaram, Patola, Muga and Pochampally — traditions protected by geography and carried by families of weavers.',
+    image:IMG+'p3-patola-rani.jpg', cardImage:IMG+'p3-patola-rani-detail.jpg', ids:['p1','p3','p5','p7','p11','p15','p16']
   }
 ];
 
@@ -2867,7 +2962,7 @@ function productGrid(list, startDelay){
    Home
    ========================================================================= */
 function viewHome(){
-  const newArrivals = PRODUCTS.filter(function(p){ return p.isNew; }).slice(0, 4);
+  const newArrivals = PRODUCTS.filter(function(p){ return p.isNew; }).slice(-4);
   const bestSellers = PRODUCTS.filter(function(p){ return p.isBest; }).slice(0, 4);
   const signature = byId('p10');
 
@@ -3490,7 +3585,7 @@ function viewCart(){
       : '<div class="empty" style="padding-top:24px">' +
           '<div class="empty-art">' + emptyArt('bag') + '</div>' +
           '<h3>Your shopping bag is empty</h3>' +
-          '<p>Nothing here yet. Explore handwoven Kanjivaram, Banarasi, Patola and more — each chosen by hand.</p>' +
+          '<p>Nothing here yet. Explore handwoven Kanjivaram, Banarasi, Paithani and more — each chosen by hand.</p>' +
           '<a class="btn btn-primary" href="#/shop">Continue Shopping</a>' +
         '</div>') +
     '</div>';
@@ -3769,7 +3864,7 @@ function viewAbout(params){
       '<div class="about-hero">' +
         '<div><span class="eyebrow">Our story</span>' +
           '<h1>Slow cloth,<br>for a loud world.</h1>' +
-          '<p>Chardho began with a single Kanjivaram and a question: why is it so hard to know who wove the silk you wear? We travelled to Kanchipuram, Varanasi, Patan and Chanderi, sat beside the looms, and began commissioning directly.</p>' +
+          '<p>Chardho began with a single Kanjivaram and a question: why is it so hard to know who wove the silk you wear? We travelled to Kanchipuram, Varanasi, Yeola, Sualkuchi and Maheshwar, sat beside the looms, and began commissioning directly.</p>' +
           '<p>Today we work with more than sixty artisan families across nine clusters. We pay for the days a saree actually takes, we keep runs small, and we tell you where every piece was made. Nothing is mass-produced. Almost nothing is repeated.</p>' +
           '<a class="btn btn-primary" href="#/shop">Shop the Collection</a>' +
         '</div>' +
