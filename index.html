@@ -1934,7 +1934,7 @@ input[type="search"]::-ms-clear{display:none;width:0;height:0}
           <div class="mega-inner">
             <div class="mega-col">
               <p class="mega-title">By Weave</p>
-              <a href="#/shop?cat=Kanjivaram" role="menuitem">Kanjivaram <span>03</span></a>
+              <a href="#/shop?cat=Kanjivaram" role="menuitem">Kanjivaram <span>05</span></a>
               <a href="#/shop?cat=Banarasi" role="menuitem">Banarasi <span>02</span></a>
               <a href="#/shop?cat=Paithani" role="menuitem">Paithani <span>01</span></a>
               <a href="#/shop?cat=Dharmavaram" role="menuitem">Dharmavaram <span>01</span></a>
@@ -1950,7 +1950,7 @@ input[type="search"]::-ms-clear{display:none;width:0;height:0}
               <a href="#/shop?occ=Festive" role="menuitem">Festive Soirées</a>
               <a href="#/shop?occ=Everyday" role="menuitem">Everyday Silks</a>
               <a href="#/shop?occ=Gifting" role="menuitem">Gifting</a>
-              <a href="#/shop" role="menuitem">View all sarees <span>17</span></a>
+              <a href="#/shop" role="menuitem">View all sarees <span>19</span></a>
             </div>
             <div class="mega-col">
               <p class="mega-title">By Edit</p>
@@ -2385,6 +2385,34 @@ const PRODUCTS = [
     zari:'Fine gold pinstripes, kadhwa buti',
     desc:'A plum Banarasi shot with fine gold pinstripes, broken by kadhwa floral butis and closed with a broad gold zari border. The pallu falls to soft taupe, framed in zari — an old Banaras idiom, cut for a modern wardrobe.',
     details:['Pure katan silk, handwoven in Varanasi','Fine gold pinstripes with kadhwa floral buti','Broad ornate gold zari border with taupe pallu','5.5 m saree with 0.8 m unstitched blouse piece','Silk Mark certified']
+  },
+  {
+    id:'p18', name:'Kanaka', cat:'Kanjivaram', weave:'Kanjivaram Silk',
+    colour:'Rust', colourHex:'#A9502F',
+    price:26900, mrp:33500,
+    tag:'New Arrival', isNew:true, isBest:false,
+    occasion:['Bridal','Wedding','Festive'],
+    stock:'In stock', stockLevel:6,
+    rating:4.9, reviews:41,
+    image:IMG+'p18-kanaka-kanjivaram.jpg', detailImage:IMG+'p18-kanaka-kanjivaram-detail.jpg',
+    origin:'Kanchipuram, Tamil Nadu',
+    zari:'Gold kattam checks, medallion border',
+    desc:'A rust Kanjivaram in the classic kattam check, every square carrying a gold floral buta and closed with a broad zari border of medallions and temple arches. The pallu is almost solid gold — the kind of weight that holds a pleat for the whole evening.',
+    details:['Pure mulberry silk, handwoven in Kanchipuram','All-over gold kattam checks with floral buta','Broad zari border with medallion and temple motifs','5.5 m saree with 0.8 m unstitched blouse piece','Silk Mark certified, GI-tagged weave']
+  },
+  {
+    id:'p19', name:'Kaveri', cat:'Kanjivaram', weave:'Kanjivaram Silk',
+    colour:'Maroon', colourHex:'#7A2434',
+    price:29500, mrp:36900,
+    tag:'New Arrival', isNew:true, isBest:false,
+    occasion:['Bridal','Wedding'],
+    stock:'Only 3 left', stockLevel:3,
+    rating:5.0, reviews:29,
+    image:IMG+'p19-kaveri-kanjivaram.jpg', detailImage:IMG+'p19-kaveri-kanjivaram-detail.jpg',
+    origin:'Kanchipuram, Tamil Nadu',
+    zari:'Korvai contrast pallu, gold checks',
+    desc:'A maroon Kanjivaram in fine gold checks, its contrast pallu falling to midnight navy with a korvai-woven bouquet of pink and lavender flowers. A thin green selvedge runs the length — a quiet signature of the loom that wove it.',
+    details:['Pure mulberry silk, handwoven in Kanchipuram','Korvai contrast pallu in navy with floral bunch','Fine gold checks and leaf buti across the body','Green selvedge with broad zari border','5.5 m saree with 0.8 m unstitched blouse piece']
   }
 ];
 
@@ -2398,7 +2426,7 @@ const COLLECTIONS = [
   {
     slug:'bridal', title:'The Bridal Edit', kicker:'For the days that matter most',
     desc:'Crimson Kanjivaram, Paithani peacocks and Dharmavaram gold — sarees chosen for weddings, muhurthams and the women who carry them.',
-    image:IMG+'p9-bridal-aadhya.jpg', cardImage:IMG+'p9-bridal-aadhya-detail.jpg', ids:['p9','p10','p1','p12','p11','p3','p17']
+    image:IMG+'p9-bridal-aadhya.jpg', cardImage:IMG+'p9-bridal-aadhya-detail.jpg', ids:['p9','p10','p1','p12','p11','p3','p17','p18','p19']
   },
   {
     slug:'festive', title:'Festive Soirées', kicker:'Light, lustre and celebration',
@@ -2413,7 +2441,7 @@ const COLLECTIONS = [
   {
     slug:'heritage', title:'Heritage Weaves', kicker:'GI-tagged, handloom, irreplaceable',
     desc:'Kanjivaram, Banarasi, Patola, Muga and Pochampally — traditions protected by geography and carried by families of weavers.',
-    image:IMG+'p3-patola-rani.jpg', cardImage:IMG+'p3-patola-rani-detail.jpg', ids:['p1','p3','p5','p7','p11','p15','p16','p17']
+    image:IMG+'p3-patola-rani.jpg', cardImage:IMG+'p3-patola-rani-detail.jpg', ids:['p1','p3','p5','p7','p11','p15','p16','p17','p18','p19']
   }
 ];
 
