@@ -2279,17 +2279,17 @@ const PRODUCTS = [
   },
   {
     id:'p10', name:'Vadhana', cat:'Kanjivaram', weave:'Kanjivaram Silk',
-    colour:'Burgundy', colourHex:'#632B36',
+    colour:'Peach', colourHex:'#D9A48E',
     price:27500, mrp:34000,
     tag:'New Arrival', isNew:true, isBest:false,
     occasion:['Bridal','Wedding','Festive'],
     stock:'In stock', stockLevel:3,
     rating:4.9, reviews:33,
-    image:IMG+'hero-portrait.jpg', detailImage:IMG+'p1-maroon-kanjivaram-detail.jpg',
+    image:IMG+'hero-portrait.jpg', detailImage:IMG+'hero-portrait-detail.jpg',
     origin:'Kanchipuram, Tamil Nadu',
-    zari:'Broad pure zari border, korvai pallu',
-    desc:'The Chardho signature. A deep burgundy Kanjivaram with a broad pure-zari border and a korvai pallu of intricate paisley — photographed here exactly as it arrives: unstitched, unhurried, unmistakable.',
-    details:['Pure mulberry silk, handwoven in Kanchipuram','Broad pure zari border with paisley pallu','Korvai three-shuttle weaving technique','5.5 m saree with 0.8 m unstitched blouse piece','Silk Mark certified, GI-tagged weave']
+    zari:'Fine zari border, hand-knotted tassels',
+    desc:'The Chardho signature. A rose-gold Kanjivaram in liquid tissue silk, its fine zari border and hand-knotted pallu tassels catching the light with every step. Photographed in the atelier courtyard with a hand-embroidered rose blouse and a temple waist belt — soft, luminous, unmistakable.',
+    details:['Pure mulberry silk, handwoven in Kanchipuram','Tissue-silk body with a fine zari border','Hand-knotted tassels on the pallu','5.5 m saree with 0.8 m unstitched blouse piece','Silk Mark certified, GI-tagged weave']
   },
   {
     id:'p11', name:'Morpankhi', cat:'Paithani', weave:'Paithani Silk',
@@ -2462,7 +2462,7 @@ SEMI_SEEDS.forEach(function(r){
 
 /* Bump a product's number when its photography is re-shot, so browsers fetch
    the new files instead of the cached ones. */
-const IMG_VERSIONS = { p10: 3, p31: 2 };
+const IMG_VERSIONS = { p10: 4, p31: 2 };
 
 PRODUCTS.forEach(p => {
   p.discount = Math.round((1 - p.price / p.mrp) * 100);
@@ -3078,7 +3078,7 @@ function viewHome(){
       '</div>' +
       '<div class="hero-media">' +
         '<div class="hero-frame"><div class="hero-img-wrap">' +
-          '<img src="' + signature.image + '" alt="Model wearing the Vadhana burgundy Kanjivaram silk saree with gold zari border" fetchpriority="high" decoding="async">' +
+          '<img src="' + signature.image + '" alt="Model wearing the Vadhana peach Kanjivaram tissue-silk saree with a rose embroidered blouse" fetchpriority="high" decoding="async">' +
           '<a class="hero-card" href="#/product/p10">' +
             '<span class="tiny">The Signature Edit</span>' +
             '<strong>Vadhana</strong>' +
