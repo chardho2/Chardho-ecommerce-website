@@ -2462,7 +2462,7 @@ SEMI_SEEDS.forEach(function(r){
 
 /* Bump a product's number when its photography is re-shot, so browsers fetch
    the new files instead of the cached ones. */
-const IMG_VERSIONS = { p31: 2 };
+const IMG_VERSIONS = { p10: 3, p31: 2 };
 
 PRODUCTS.forEach(p => {
   p.discount = Math.round((1 - p.price / p.mrp) * 100);
