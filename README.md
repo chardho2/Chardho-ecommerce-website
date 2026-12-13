@@ -14,6 +14,15 @@ directly in Chrome or Edge, or serve it with the small Flask wrapper.
 **Directly (no server):** open `index.html` in Chrome or Edge. Everything works offline — the
 typefaces are embedded and product photography is loaded from `static/images/`.
 
+**With the preview server:**
+
+```bash
+python3 serve.py       # http://localhost:8000
+```
+
+It sends `Cache-Control: no-store`, so a refresh always picks up the latest build
+instead of a cached copy of the page or its images.
+
 **With Flask:**
 
 ```bash
@@ -55,6 +64,7 @@ override the default 5000.
 index.html            the storefront (markup, styles, app and embedded fonts)
 static/images/        product, detail and border photography
 app.py                optional Flask wrapper
+serve.py              static preview server (no-store, port 8000)
 templates/home.html   legacy redirect, kept for compatibility
 ```
 
